@@ -24,6 +24,9 @@
                 <form method = "POST" action = "/chats/<%= chat._id %>?_method=DELETE">
                     <button>Delete</button>
                 </form>
+                <form action = "/chats/<%= chat._id %>" method = "GET">
+                    <button>Show</button>
+                </form>
             </div>
             <P>Received by: <%= chat.to %></P>
             <hr>

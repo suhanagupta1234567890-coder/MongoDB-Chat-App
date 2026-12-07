@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Details</title>
+</head>
+<body>
+
+    <p>Chat ID: <%= chat._id %></p>
+
+    <p>
+        Sent from <b><%= chat.from %></b>
+        to
+        <b><%= chat.to %></b>
+    </p>
+
+    <p><%= chat.msg %></p>
+
+    <p>
+        Created At:
+        <%= new Date(chat.created_at).toLocaleString() %>
+    </p>
+
+    <p>
+        Last Updated:
+        <%= chat.updated_at ? new Date(chat.updated_at).toLocaleString() : "Not Updated" %>
+    </p>
+
+    <a href="/chats/<%= chat._id %>/edit">
+        <button>Edit</button>
+    </a>
+
+    <a href="/chats">
+        <button>Back</button>
+    </a>
+
+</body>
+</html>
